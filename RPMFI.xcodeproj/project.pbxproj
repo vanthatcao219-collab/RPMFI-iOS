@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13F12851046657C053CF3E90 = {
+			isa = PBXBuildFile;
+			fileRef = 06E169D129BC3C861298A6DA;
+		};
+		302DC2AD86502A75EAD92B26 = {
+			isa = PBXBuildFile;
+			fileRef = 70B21E14B7036D2EA03EF762;
+		};
+		62ADFAF7EDC910F8379C61C6 = {
+			isa = PBXBuildFile;
+			fileRef = 1A4C8F32E95A9FD25E99B0F8;
+		};
+		6EEEE39B1AB4355FA617C29C = {
+			isa = PBXBuildFile;
+			fileRef = 926215B008EBBA578C8620F6;
+		};
+		805A6232D3EC900D44609D82 = {
+			isa = PBXBuildFile;
+			fileRef = 74A5E9BA8482415525970AE5;
+		};
+		8398AC4E7F2B90EB21C7D16F = {
+			isa = PBXBuildFile;
+			fileRef = AECC464D4F59EAF30D88A1CD;
+		};
+		A55376DB9A850FBEC27D5DCD = {
+			isa = PBXBuildFile;
+			fileRef = 72E5D15B542CECD5967F2F27;
+		};
+		A765C3B2BE67EEF6449B91F1 = {
+			isa = PBXBuildFile;
+			fileRef = 2CB3FDCEC0A9FADFCB25FC57;
+		};
+		B377E4A8DBF87DAA1FC3E5D3 = {
+			isa = PBXBuildFile;
+			fileRef = 36B4EB96B19B7F8164BFE4D8;
+		};
+		E08BEDB44CC4EE9FAD5FD0B8 = {
+			isa = PBXBuildFile;
+			fileRef = D67C80E00711D5B29093EF66;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06E169D129BC3C861298A6DA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = InfoView.swift;
+			sourceTree = "<group>";
+		};
+		1A4C8F32E95A9FD25E99B0F8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ContentView.swift;
+			sourceTree = "<group>";
+		};
+		2CB3FDCEC0A9FADFCB25FC57 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BLEManager.swift;
+			sourceTree = "<group>";
+		};
+		36B4EB96B19B7F8164BFE4D8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TableScreen.swift;
+			sourceTree = "<group>";
+		};
+		70B21E14B7036D2EA03EF762 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DashView.swift;
+			sourceTree = "<group>";
+		};
+		72E5D15B542CECD5967F2F27 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Theme.swift;
+			sourceTree = "<group>";
+		};
+		74A5E9BA8482415525970AE5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Models.swift;
+			sourceTree = "<group>";
+		};
+		926215B008EBBA578C8620F6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		AECC464D4F59EAF30D88A1CD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = RPMFIApp.swift;
+			sourceTree = "<group>";
+		};
+		D67C80E00711D5B29093EF66 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EcuView.swift;
+			sourceTree = "<group>";
+		};
+		F5BF48AA40CAD7891EB709FC = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = RPMFI.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA6BB2E26A0CCFEF79A2DF42 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3936A56E033FE156B0D38F79 = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B19911C44BD755AB4F173858 = {
+			isa = PBXGroup;
+			children = (
+				CA452AC6DB53E1C10D6D7F5F,
+				3936A56E033FE156B0D38F79,
+			);
+			sourceTree = "<group>";
+		};
+		CA452AC6DB53E1C10D6D7F5F = {
+			isa = PBXGroup;
+			children = (
+				2CB3FDCEC0A9FADFCB25FC57,
+				1A4C8F32E95A9FD25E99B0F8,
+				70B21E14B7036D2EA03EF762,
+				D67C80E00711D5B29093EF66,
+				06E169D129BC3C861298A6DA,
+				74A5E9BA8482415525970AE5,
+				AECC464D4F59EAF30D88A1CD,
+				36B4EB96B19B7F8164BFE4D8,
+				72E5D15B542CECD5967F2F27,
+				926215B008EBBA578C8620F6,
+			);
+			path = RPMFI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D91AF6958918AF87D6A057C1;
+			buildPhases = (
+				F37F801ADEA753D69F245CAA,
+				FA6BB2E26A0CCFEF79A2DF42,
+				33F142212957EABBFDC6831F,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RPMFI;
+			productName = RPMFI;
+			productReference = F5BF48AA40CAD7891EB709FC;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 351325A660B25474456AF5C9;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B19911C44BD755AB4F173858;
+			productRefGroup = 3936A56E033FE156B0D38F79;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		33F142212957EABBFDC6831F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6EEEE39B1AB4355FA617C29C,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F37F801ADEA753D69F245CAA = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A765C3B2BE67EEF6449B91F1,
+				62ADFAF7EDC910F8379C61C6,
+				302DC2AD86502A75EAD92B26,
+				E08BEDB44CC4EE9FAD5FD0B8,
+				13F12851046657C053CF3E90,
+				805A6232D3EC900D44609D82,
+				8398AC4E7F2B90EB21C7D16F,
+				B377E4A8DBF87DAA1FC3E5D3,
+				A55376DB9A850FBEC27D5DCD,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		293A5B816A2FADE15A3C7B02 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MTL_FAST_MATH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		30F33F93A3C7974A1B5FCB33 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RPM FI";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "RPM FI dùng Bluetooth để kết nối với đồng hồ RPM FI trên xe.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vn.rpmfi.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4ED3C4B22349DD5A28B27128 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MTL_FAST_MATH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+			};
+			name = Debug;
+		};
+		981A7673EDCC40225DDFC7BF = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RPM FI";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "RPM FI dùng Bluetooth để kết nối với đồng hồ RPM FI trên xe.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vn.rpmfi.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		351325A660B25474456AF5C9 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4ED3C4B22349DD5A28B27128,
+				293A5B816A2FADE15A3C7B02,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D91AF6958918AF87D6A057C1 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				981A7673EDCC40225DDFC7BF,
+				30F33F93A3C7974A1B5FCB33,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
